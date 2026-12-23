@@ -112,16 +112,18 @@ font-size: 4rem;
   border-radius: 20px;
 }
 #preloader {
-  position: static;
+  position: fixed;
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 9999;         /* stays above navbar and slider */
+  z-index: 9999;       
+  inset: 0;
   transition: opacity 0.6s ease, visibility 0.6s ease;
+  background-color: white;
 }
 
 #preloader img {
-  width: 150px;
+  width: 100px;
   max-width: 70%;
   animation: pulse 1.2s ease-in-out infinite;
 }
