@@ -121,7 +121,7 @@ font-size: 4rem;
 }
 
 #preloader img {
-  width: 250px;
+  width: 150px;
   max-width: 70%;
   animation: pulse 1.2s ease-in-out infinite;
 }
